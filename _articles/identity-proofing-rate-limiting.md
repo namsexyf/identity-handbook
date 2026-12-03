@@ -1,4 +1,4 @@
----
+---3
 title: "Identity Verification Rate Limiting"
 description: "Rate limits in identity verification"
 layout: article
